@@ -74,6 +74,13 @@ const TEMPLATE_MAP: Record<Route['pathname'], string> = {
   '/operation/[id]': '%network_name% operation %id%',
   '/cc/tx/[hash]': '%network_name% cross-chain transaction %hash% details',
 
+  // cadence routes
+  '/cadence': '%network_name% Cadence VM explorer',
+  '/cadence/account/[address]': '%network_name% Cadence account %address%',
+  '/cadence/accounts': '%network_name% top Cadence accounts',
+  '/cadence/blocks': '%network_name% Cadence blocks',
+  '/cadence/transactions': '%network_name% Cadence transactions',
+
   // multichain routes
   '/chain/[chain_slug]/accounts/label/[slug]': '%network_name% addresses search by label',
   '/chain/[chain_slug]/advanced-filter': '%network_name% advanced filter',

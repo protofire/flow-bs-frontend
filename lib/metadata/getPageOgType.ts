@@ -70,6 +70,13 @@ const OG_TYPE_DICT: Record<Route['pathname'], OGPageType> = {
   '/operation/[id]': 'Regular page',
   '/cc/tx/[hash]': 'Regular page',
 
+  // cadence routes
+  '/cadence': 'Root page',
+  '/cadence/account/[address]': 'Regular page',
+  '/cadence/accounts': 'Root page',
+  '/cadence/blocks': 'Root page',
+  '/cadence/transactions': 'Root page',
+
   // multichain routes
   '/chain/[chain_slug]/accounts/label/[slug]': 'Root page',
   '/chain/[chain_slug]/advanced-filter': 'Regular page',

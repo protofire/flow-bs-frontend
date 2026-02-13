@@ -68,6 +68,13 @@ export const PAGE_TYPE_DICT: Record<Route['pathname'], string> = {
   '/operation/[id]': 'Operation details',
   '/cc/tx/[hash]': 'Cross-chain transaction details',
 
+  // cadence routes
+  '/cadence': 'Cadence VM overview',
+  '/cadence/account/[address]': 'Cadence account details',
+  '/cadence/accounts': 'Top Cadence accounts',
+  '/cadence/blocks': 'Cadence blocks',
+  '/cadence/transactions': 'Cadence transactions',
+
   // multichain routes
   '/chain/[chain_slug]/accounts/label/[slug]': 'Chain addresses search by label',
   '/chain/[chain_slug]/advanced-filter': 'Chain advanced filter',

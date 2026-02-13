@@ -333,12 +333,45 @@ export default function useNavItems(): ReturnType {
       ...config.UI.navigation.otherLinks,
     ].filter(Boolean);
 
+    const cadenceNavItems: Array<NavItem> = [
+      {
+        text: 'Overview',
+        nextRoute: { pathname: '/cadence' as const },
+        icon: 'navigation/blockchain',
+        isActive: pathname === '/cadence',
+      },
+      {
+        text: 'Blocks',
+        nextRoute: { pathname: '/cadence/blocks' as const },
+        icon: 'navigation/block',
+        isActive: pathname === '/cadence/blocks',
+      },
+      {
+        text: 'Transactions',
+        nextRoute: { pathname: '/cadence/transactions' as const },
+        icon: 'navigation/transactions',
+        isActive: pathname === '/cadence/transactions',
+      },
+      {
+        text: 'Accounts',
+        nextRoute: { pathname: '/cadence/accounts' as const },
+        icon: 'navigation/top_accounts',
+        isActive: pathname === '/cadence/accounts' || pathname === '/cadence/account/[address]',
+      },
+    ];
+
     const mainNavItems: ReturnType['mainNavItems'] = [
       {
-        text: 'Blockchain',
+        text: 'Flow EVM',
         icon: 'navigation/blockchain',
         isActive: blockchainNavItems.flat().some(item => isInternalItem(item) && item.isActive),
         subItems: blockchainNavItems,
+      },
+      {
+        text: 'Cadence VM',
+        icon: 'navigation/blockchain',
+        isActive: cadenceNavItems.some(item => isInternalItem(item) && item.isActive),
+        subItems: cadenceNavItems,
       },
       {
         text: 'Tokens',

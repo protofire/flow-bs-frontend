@@ -73,6 +73,13 @@ const TEMPLATE_MAP: Record<Route['pathname'], string> = {
   '/operation/[id]': DEFAULT_TEMPLATE,
   '/cc/tx/[hash]': DEFAULT_TEMPLATE,
 
+  // cadence routes
+  '/cadence': DEFAULT_TEMPLATE,
+  '/cadence/account/[address]': 'View Cadence account %address% details on %network_title%',
+  '/cadence/accounts': DEFAULT_TEMPLATE,
+  '/cadence/blocks': DEFAULT_TEMPLATE,
+  '/cadence/transactions': DEFAULT_TEMPLATE,
+
   // multichain routes
   '/chain/[chain_slug]/accounts/label/[slug]': DEFAULT_TEMPLATE,
   '/chain/[chain_slug]/advanced-filter': DEFAULT_TEMPLATE,
